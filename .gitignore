@@ -1,0 +1,28 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Pretrained Model Weights & Caches (auto-downloaded on first run)
+models/
+*.pt
+*.onnx
+*.safetensors
+
+# Local Video Inputs & Annotated Outputs
+outputs/
+demo_output/
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+
+# OS & Editor Metadata
+.DS_Store
+.vscode/
+.idea/
