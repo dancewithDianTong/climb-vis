@@ -4,6 +4,12 @@
 
 Unlike generic pose overlays, `climb-vis` is engineered specifically for real-world climbing videos (back-to-camera views, folded lock-offs, heel hooks, crossovers, handheld camera panning, and large 1080p/4K phone `.mov` files).
 
+![Climbing Motion-Skeleton Progression](assets/demo_progression.jpg)
+
+### Side-by-Side Split Telemetry Mode (`--mode split`)
+
+![Split Overlay and Dark Telemetry Grid](assets/demo_split.jpg)
+
 ---
 
 ## Installation
